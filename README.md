@@ -191,3 +191,4 @@ Is this your first time here? You should definitely take a look at these scripts
 * [lgtome/polybar-npm](https://github.com/lgtome/polybar-npm): A polybar script to get updates of specific packages from the npm
 * [exaroth/programming-wisdom](https://github.com/exaroth/programming-wisdom) Polybar plugin containing programming wisdom to meditate over during long coding sessions. 
 * [livetennisapi/polybar-tennis-scores](https://github.com/livetennisapi/polybar-tennis-scores): Live tennis scores in one compact line, with next-fixture fallback and a quota-safe cache
+* [smart-sites/polybar-grades-reviews](https://github.com/smart-sites/polybar-grades-reviews): Average star rating and the number of reviews that need a reply for a business on Grades.com
