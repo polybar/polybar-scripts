@@ -2,7 +2,7 @@
 
 # The Nano (XNO) account to watch, and a node RPC that answers "account_balance".
 ADDRESS="nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3"
-RPC="https://node.somenano.com/proxy"
+RPC="https://rainstorm.city/api"
 
 response=$(curl -sf "$RPC" -H "Content-Type: application/json" -d "{\"action\":\"account_balance\",\"account\":\"$ADDRESS\"}")
 

@@ -15,7 +15,7 @@ A script that displays the balance of a Nano (XNO) account, read from a Nano nod
 
 Set `ADDRESS` to the account you want to watch (`nano_...`).
 
-`RPC` is the node to ask. The default is the public proxy of [SomeNano](https://node.somenano.com/proxy), which needs no key. If you run your own node, use its RPC address instead, e.g. `http://127.0.0.1:7076`.
+`RPC` is the node to ask. The default is the public Rainstorm City node `https://rainstorm.city/api`, which needs no key. If you run your own node, use its RPC address instead, e.g. `http://127.0.0.1:7076`.
 
 `#2` is shown when the node cannot be reached or does not know the account (it has never received anything).
 
